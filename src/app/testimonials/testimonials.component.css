@@ -1,0 +1,32 @@
+/* ===== TESTIMONIALS ===== */
+.testimonials {
+  background: #F8FAFC;
+  padding: 70px 60px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 34px;
+  color: #0A3D62;
+  margin-bottom: 40px;
+}
+
+.testimonial-list {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.testimonial-card {
+  background: #FFFFFF;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 420px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.testimonial-card p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}

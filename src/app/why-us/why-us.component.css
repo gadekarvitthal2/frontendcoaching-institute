@@ -1,0 +1,29 @@
+/* ===== WHY US ===== */
+.why-us {
+  background: #FFFFFF;
+  padding: 70px 60px;
+}
+
+.why-us h2 {
+  text-align: center;
+  font-size: 34px;
+  color: #0A3D62;
+  margin-bottom: 50px;
+}
+
+.features {
+  display: flex;
+  gap: 30px;
+}
+
+.feature-card {
+  background: #F8FAFC;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.feature-card h3 {
+  margin-bottom: 12px;
+  color: #0A3D62;
+}

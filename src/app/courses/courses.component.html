@@ -1,0 +1,45 @@
+<section class="courses-page">
+
+  <h1 class="title">🎓 Our Professional Courses</h1>
+
+  <div class="category-tabs">
+    <button *ngFor="let cat of categories"
+      (click)="selectCategory(cat)"
+      [class.active]="selectedCategory === cat">
+      {{cat}}
+    </button>
+  </div>
+
+  <!-- SEARCH BAR -->
+<div class="search-box">
+  <input 
+    type="text" 
+    placeholder="🔍 Search courses (e.g. AutoCAD, Java, PLC, Python...)"
+    [(ngModel)]="searchText"
+    (input)="applyFilters()"
+  />
+</div>
+
+
+  <div class="courses-grid">
+
+    <div class="course-card" *ngFor="let course of filteredCourses">
+
+      <h3>{{course.name}}</h3>
+      <p class="category">{{course.category}}</p>
+
+      <div class="details">
+        <span>⏱ {{course.duration}}</span>
+        <span>🎯 {{course.level}}</span>
+      </div>
+
+      <div class="footer">
+        <span class="price">₹{{course.price}}</span>
+        <button>Enroll Now</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

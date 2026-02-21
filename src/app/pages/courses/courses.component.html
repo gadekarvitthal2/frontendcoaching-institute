@@ -1,0 +1,81 @@
+<div class="page-wrapper">
+
+  <div class="erp-card">
+
+    <div class="card-title">
+      Student Courses
+    </div>
+
+    <div class="table-responsive table-scroll">
+
+      <table class="table erp-table align-middle">
+
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Course</th>
+            <th>Remaining ₹</th>
+            <th style="width:140px">Progress</th>
+            <th>Device</th>
+            <th>Trainer</th>
+            <th>Type</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Fee Details</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr *ngFor="let c of courses">
+
+            <td>{{c.id}}</td>
+
+            <td class="fw-bold">{{c.name}}</td>
+
+            <td>₹ {{c.remaining}}</td>
+
+            <!-- Progress -->
+            <td>
+              <div class="progress">
+                <div
+                  class="progress-bar"
+                  [style.width.%]="c.progress">
+                  {{c.progress}}%
+                </div>
+              </div>
+            </td>
+
+            <td class="text-success fw-bold">{{c.device}}</td>
+
+            <td>{{c.trainer}}</td>
+
+            <td>{{c.type}}</td>
+
+            <td>
+              <span class="badge"
+                    [ngClass]="getStatusClass(c.status)">
+                {{c.status}}
+              </span>
+            </td>
+
+            <td>{{c.date}}</td>
+
+            <td>
+              <small>
+                Total: ₹{{c.fee.total}} <br>
+                Paid: ₹{{c.fee.paid}} <br>
+                Remaining: ₹{{c.fee.remaining}} <br>
+                Discount: {{c.fee.discount}}
+              </small>
+            </td>
+
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+  </div>
+</div>

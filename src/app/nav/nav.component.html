@@ -1,0 +1,16 @@
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    Education <span>Trainings</span>
+  </div>
+
+  <ul class="nav-links">
+    <li *ngFor="let item of navItems">
+      <a [routerLink]="item.link">{{ item.label }}</a>
+    </li>
+  </ul>
+
+  <button class="cta-btn" [routerLink]="['/login']">
+    Login
+  </button>
+</nav>

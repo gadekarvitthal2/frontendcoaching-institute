@@ -1,0 +1,39 @@
+/* ===== PLACEMENTS ===== */
+.placements {
+  background: #FFFFFF;
+  padding: 70px 60px;
+  text-align: center;
+}
+
+.placements h2 {
+  font-size: 34px;
+  color: #0A3D62;
+  margin-bottom: 16px;
+}
+
+.placement-desc {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #1F2933;
+}
+
+.placement-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.stat-card {
+  background: #F8FAFC;
+  padding: 30px;
+  border-radius: 12px;
+  min-width: 200px;
+}
+
+.stat-card strong {
+  font-size: 28px;
+  color: #0A3D62;
+  display: block;
+  margin-bottom: 6px;
+}

@@ -1,0 +1,90 @@
+.demo-page {
+  padding: 70px 8%;
+  background: var(--bg);
+  font-family: "Poppins", sans-serif;
+}
+
+.demo-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: var(--white);
+  padding: 40px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* LEFT SIDE */
+.demo-left h1 {
+  color: var(--primary);
+  font-size: 2.4rem;
+}
+
+.demo-left p {
+  margin: 10px 0 20px;
+}
+
+.demo-left ul {
+  list-style: none;
+  padding: 0;
+}
+
+.demo-left li {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+/* FORM */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.2);
+}
+
+.form-group small {
+  color: red;
+  font-size: 0.8rem;
+}
+
+button {
+  width: 100%;
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.success-msg {
+  margin-top: 15px;
+  color: green;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .demo-container {
+    grid-template-columns: 1fr;
+  }
+}

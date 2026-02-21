@@ -1,0 +1,17 @@
+<div class="topbar">
+
+  <div>
+    📱 {{student.mobile}} &nbsp; ✉ {{student.email}}
+  </div>
+
+  <div class="right">
+
+    <!-- <button class="btn">Wallet : ₹ {{student.wallet}}</button> -->
+    <button class="btn" [routerLink]="['/pages/profile']">Profile</button>
+    <button class="btn" [routerLink]="['/pages/courses']">Courses</button>
+
+    👤 {{student.name}}
+
+  </div>
+
+</div>

@@ -1,0 +1,111 @@
+<div class="demo-page">
+
+    <div class="demo-container">
+
+        <!-- LEFT SIDE -->
+        <div class="demo-left">
+            <h1>Student Registration 🎓</h1>
+            <p>Fill all details to enroll in the course</p>
+
+            <ul>
+                <li>✔ Admission Confirmation</li>
+                <li>✔ Course Access</li>
+                <li>✔ Attendance Tracking</li>
+                <li>✔ Fees Management</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT SIDE FORM -->
+        <div>
+
+            <form (ngSubmit)="submitForm()" #studentForm="ngForm">
+
+                <div class="form-group">
+                    <input type="text" name="name" [(ngModel)]="student.name" placeholder="Full Name" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" name="mobile" [(ngModel)]="student.mobile" placeholder="Mobile Number" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" name="parentMobile" [(ngModel)]="student.parentMobile"
+                        placeholder="Parent Mobile Number" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" name="email" [(ngModel)]="student.email" placeholder="Email Address" required>
+                </div>
+
+                <div class="form-group">
+                    <select [(ngModel)]="student.gender" name="gender" required>
+                        <option value="" disabled>Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <input type="date" name="dob" [(ngModel)]="student.dob" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" name="address" [(ngModel)]="student.address" placeholder="Full Address" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" name="city" [(ngModel)]="student.city" placeholder="City" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" name="state" [(ngModel)]="student.state" placeholder="State" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" name="qualification" [(ngModel)]="student.qualification"
+                        placeholder="Qualification (10th/12th/Graduate)" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" name="college" [(ngModel)]="student.college" placeholder="School / College Name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <select name="course" [(ngModel)]="student.course" required>
+                        <option value="">Select Course</option>
+                        <option>Angular</option>
+                        <option>NodeJS</option>
+                        <option>Python</option>
+                        <option>Full Stack Development</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <select name="mode" [(ngModel)]="student.mode" required>
+                        <option value="">Training Mode</option>
+                        <option>Online</option>
+                        <option>Offline</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" name="aadhaar" [(ngModel)]="student.aadhaar" placeholder="Aadhaar Number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <input type="password" name="password" [(ngModel)]="student.password" placeholder="Create Password"
+                        required>
+                </div>
+
+                <button type="submit">Register Student</button>
+
+            </form>
+
+        </div>
+
+    </div>
+</div>

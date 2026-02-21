@@ -1,0 +1,135 @@
+<div class="page-wrapper" [formGroup]="form">
+
+  <!-- HEADER -->
+  <!-- <div class="erp-header">
+
+    <div class="contact">
+      📱 {{ form.value.profile.mobile }}
+      &nbsp;&nbsp;
+      ✉️ {{ form.value.profile.email }}
+    </div>
+
+    <div class="actions">
+      <span class="wallet">Wallet ₹ {{ form.value.profile.wallet }}</span>
+      <button class="btn-accent" (click)="toggleEdit()">
+        {{ editMode ? 'Cancel' : 'Edit' }}
+      </button>
+      <button *ngIf="editMode" class="btn-primary" (click)="save()">Save</button>
+    </div>
+  </div> -->
+
+
+  <!-- PROFILE DETAILS -->
+  <div class="erp-card" formGroupName="profile">
+    <div class="card-title">Profile Details</div>
+
+    <table class="erp-table">
+
+      <tr>
+        <th>ID</th>
+        <td>{{form.value.profile.studentId}}</td>
+        <th>Date Joined</th>
+        <td>{{form.value.profile.dateJoined}}</td>
+      </tr>
+
+      <tr>
+        <th>Name</th>
+        <td>{{form.value.profile.name}}</td>
+        <th>DOB</th>
+        <td>{{form.value.profile.dob}}</td>
+      </tr>
+
+      <tr>
+        <th>Email</th>
+        <td>{{form.value.profile.email}}</td>
+        <th>Mobile</th>
+        <td>{{form.value.profile.mobile}}</td>
+      </tr>
+
+      <tr>
+        <th>Photo</th>
+        <td>
+          <img [src]="form.value.profile.photo" class="photo">
+        </td>
+        <th>Birth Place</th>
+        <td>{{form.value.profile.birthPlace}}</td>
+      </tr>
+
+      <tr>
+        <th>Branch</th>
+        <td colspan="3">{{form.value.profile.branch}}</td>
+      </tr>
+
+    </table>
+  </div>
+
+
+  <!-- ADDRESS -->
+  <div class="erp-card" formGroupName="address">
+    <div class="card-title">Address Details</div>
+
+    <table class="erp-table">
+      <tr>
+        <th>Type</th><td>{{form.value.address.type}}</td>
+        <th>Pincode</th><td>{{form.value.address.pincode}}</td>
+      </tr>
+      <tr>
+        <th>Line 1</th><td>{{form.value.address.line1}}</td>
+        <th>City</th><td>{{form.value.address.city}}</td>
+      </tr>
+      <tr>
+        <th>Line 2</th><td>{{form.value.address.line2}}</td>
+        <th>State</th><td>{{form.value.address.state}}</td>
+      </tr>
+    </table>
+  </div>
+
+
+  <!-- EDUCATION -->
+  <div class="erp-card" formGroupName="education">
+    <div class="card-title">Education</div>
+
+    <table class="erp-table">
+      <tr>
+        <th>Status</th><td>{{form.value.education.status}}</td>
+        <th>Technical</th><td>{{form.value.education.technical}}</td>
+      </tr>
+      <tr>
+        <th>Qualification</th><td colspan="3">{{form.value.education.qualification}}</td>
+      </tr>
+    </table>
+  </div>
+
+
+  <!-- GUARDIAN -->
+  <div class="erp-card" formGroupName="guardian">
+    <div class="card-title">Guardian Details</div>
+
+    <table class="erp-table">
+      <tr>
+        <th>Father</th><td>{{form.value.guardian.father}}</td>
+        <th>Contact</th><td>{{form.value.guardian.contact}}</td>
+      </tr>
+      <tr>
+        <th>Mother</th><td colspan="3">{{form.value.guardian.mother}}</td>
+      </tr>
+    </table>
+  </div>
+
+
+  <!-- OTHER -->
+  <div class="erp-card" formGroupName="other">
+    <div class="card-title">Other Details</div>
+
+    <table class="erp-table">
+      <tr>
+        <th>Aadhar</th><td>{{form.value.other.aadhar}}</td>
+        <th>Marital</th><td>{{form.value.other.marital}}</td>
+      </tr>
+      <tr>
+        <th>Caste</th><td colspan="3">{{form.value.other.caste}}</td>
+      </tr>
+    </table>
+  </div>
+
+</div>

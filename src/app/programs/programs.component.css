@@ -1,0 +1,20 @@
+/* ===== PROGRAMS ===== */
+.programs {
+  background: #F8FAFC;
+  padding: 70px 60px;
+}
+
+.programs h2 {
+  font-size: 34px;
+  color: #0A3D62;
+  margin-bottom: 30px;
+}
+
+.programs ul {
+  list-style: none;
+}
+
+.programs li {
+  font-size: 18px;
+  margin-bottom: 14px;
+}

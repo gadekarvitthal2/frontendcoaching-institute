@@ -1,0 +1,81 @@
+.page-wrapper {
+  background: var(--bg);
+  padding: 20px;
+}
+
+/* HEADER */
+.erp-header {
+  background: var(--white);
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.wallet {
+  background: var(--accent);
+  color: white;
+  padding: 6px 12px;
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+/* CARDS */
+.erp-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 6px rgba(0,0,0,.06);
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.card-title {
+  background: #f3f6f9;
+  padding: 10px 14px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* TABLE */
+.erp-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.erp-table th {
+  background: #f8fafc;
+  width: 18%;
+  padding: 10px;
+  color: var(--primary);
+  border: 1px solid #e5e7eb;
+}
+
+.erp-table td {
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+/* IMAGE */
+.photo {
+  width: 90px;
+  border-radius: var(--radius);
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: var(--radius);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: var(--radius);
+}

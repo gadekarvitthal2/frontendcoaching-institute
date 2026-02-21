@@ -1,0 +1,71 @@
+<div class="demo-page">
+
+  <div class="demo-container">
+
+    <!-- LEFT SIDE -->
+    <div class="demo-left">
+      <h1>Login 🔐</h1>
+      <p>Login to access your dashboard</p>
+
+      <ul>
+        <li>✔ Student Portal</li>
+        <li>✔ Trainer Management</li>
+        <li>✔ Business Operations</li>
+        <li>✔ Reports & Analytics</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <div>
+
+      <!-- ⭐ ngSubmit added -->
+      <form (ngSubmit)="login()" #loginForm="ngForm">
+
+        <div class="form-group">
+          <input
+            type="text"
+            placeholder="Email or Mobile Number"
+            name="username"
+            [(ngModel)]="loginData.username"
+            required>
+        </div>
+
+        <div class="form-group">
+          <input
+            type="password"
+            placeholder="Password"
+            name="password"
+            [(ngModel)]="loginData.password"
+            required>
+        </div>
+
+        <div class="form-group">
+          <select
+            name="role"
+            [(ngModel)]="loginData.role"
+            required>
+
+            <option value="">Select Role</option>
+            <option>Student</option>
+            <option>Business Manager</option>
+            <option>Business Head</option>
+            <option>Trainer</option>
+          </select>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <p style="text-align:center;margin-top:10px;">
+          Don’t have account?
+          <a [routerLink]="['/student-registration']"
+             style="color:var(--accent);font-weight:600;cursor:pointer;">
+             Register
+          </a>
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+</div>

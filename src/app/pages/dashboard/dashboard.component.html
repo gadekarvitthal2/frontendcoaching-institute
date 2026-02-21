@@ -1,0 +1,23 @@
+<div class="layout">
+
+  <!-- <app-sidebar></app-sidebar> -->
+
+  <div class="content">
+
+    <!-- <app-dashboard-header [student]="student"></app-dashboard-header> -->
+
+    <h2>Courses ({{student.courses.length}})</h2>
+
+    <div class="grid">
+
+      <div class="card" *ngFor="let c of student.courses">
+        <img width="400" height="250" loading="lazy" alt="course" [src]="c.image">
+        <h4>{{c.title}}</h4>
+        <p>Category : {{c.category}}</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

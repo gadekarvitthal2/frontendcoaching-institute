@@ -1,0 +1,23 @@
+/* ===== FOOTER ===== */
+.footer {
+  background: #1F2933;
+  color: #FFFFFF;
+  padding: 40px 60px 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.footer h3 {
+  color: #F97316;
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.8;
+}

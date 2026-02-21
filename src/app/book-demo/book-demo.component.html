@@ -1,0 +1,80 @@
+<section class="demo-page">
+
+    <div class="demo-container">
+
+        <div class="demo-left">
+            <h1>🎓 Book a Free Demo Class</h1>
+            <p>Fill the form and our team will contact you shortly.</p>
+
+            <ul>
+                <li>✔ Free Career Guidance</li>
+                <li>✔ Demo Class Access</li>
+                <li>✔ Course Recommendation</li>
+                <li>✔ Placement Guidance</li>
+            </ul>
+        </div>
+
+        <div class="demo-right">
+
+            <form [formGroup]="demoForm" (ngSubmit)="submitDemo()">
+
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" formControlName="name">
+                    <small *ngIf="demoForm.get('name')?.invalid && demoForm.get('name')?.touched">
+                        Name is required
+                    </small>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Mobile Number" formControlName="mobile">
+                    <small *ngIf="demoForm.get('mobile')?.invalid && demoForm.get('mobile')?.touched">
+                        Enter valid mobile number
+                    </small>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email (optional)" formControlName="email">
+                </div>
+
+                <!-- SELECT CATEGORY -->
+                <div class="form-group">
+                    <select formControlName="category" (change)="onCategoryChange()">
+                        <option value="">Select Category</option>
+                        <option *ngFor="let cat of categories" [value]="cat">
+                            {{cat}}
+                        </option>
+                    </select>
+                </div>
+
+                <!-- SELECT COURSE -->
+                <div class="form-group">
+                    <select formControlName="course">
+                        <option value="">Select Course</option>
+                        <option *ngFor="let c of filteredCourses" [value]="c.name">
+                            {{c.name}}
+                        </option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <select formControlName="mode">
+                        <option value="">Training Mode</option>
+                        <option>Offline</option>
+                        <option>Online</option>
+                    </select>
+                </div>
+
+                <button type="submit" [disabled]="demoForm.invalid">Book Demo</button>
+
+            </form>
+
+            <div class="success-msg" *ngIf="successMessage">
+                ✅ Demo booked successfully! We will contact you soon.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
