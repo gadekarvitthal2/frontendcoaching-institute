@@ -21,25 +21,72 @@
 </div>
 
 
-  <div class="courses-grid">
+<div class="courses-grid">
 
-    <div class="course-card" *ngFor="let course of filteredCourses">
+  <div class="course-card" *ngFor="let course of filteredCourses">
 
-      <h3>{{course.name}}</h3>
-      <p class="category">{{course.category}}</p>
+    <!-- Popular Badge -->
+    <div class="badge">
+      ⭐ Popular
+    </div>
 
-      <div class="details">
-        <span>⏱ {{course.duration}}</span>
-        <span>🎯 {{course.level}}</span>
+    <!-- Top -->
+    <div class="card-top">
+
+      <div class="course-icon">
+        <i class="fas fa-laptop-code"></i>
       </div>
 
-      <div class="footer">
-        <span class="price">₹{{course.price}}</span>
-        <button>Enroll Now</button>
+      <span class="category">
+        {{course.category}}
+      </span>
+
+    </div>
+
+    <!-- Course Title -->
+
+    <h3>{{course.name}}</h3>
+
+    <!-- Details -->
+
+    <div class="details">
+
+      <div class="detail-box">
+        <i class="fas fa-clock"></i>
+        <span>{{course.duration}}</span>
+      </div>
+
+      <div class="detail-box">
+        <i class="fas fa-signal"></i>
+        <span>{{course.level}}</span>
       </div>
 
     </div>
 
+    <!-- Footer -->
+
+    <div class="footer">
+
+      <div class="price">
+
+        <small>Starting From</small>
+
+        <h2>₹{{course.price}}</h2>
+
+      </div>
+
+      <button>
+
+        Enroll
+
+        <i class="fas fa-arrow-right"></i>
+
+      </button>
+
+    </div>
+
   </div>
+
+</div>
 
 </section>

@@ -1,25 +1,250 @@
-<section class="placements">
-  <h2>Placement Support</h2>
+<!-- =======================================================
+     PLACEMENT HERO SECTION
+======================================================= -->
 
-  <p class="placement-desc">
-    We provide complete placement assistance including resume building,
-    mock interviews, and company referrals.
-  </p>
+<section class="placement-hero">
 
-  <div class="placement-stats">
-    <div class="stat-card">
-      <strong>300+</strong>
-      <span>Hiring Partners</span>
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                🎯 100% Placement Assistance
+            </span>
+
+            <h1>
+                Transform Your Skills Into
+                <span>Successful Careers</span>
+            </h1>
+
+            <p>
+                We empower students with industry-oriented training,
+                live projects, interview preparation, resume building,
+                and dedicated placement support to help them secure
+                rewarding careers in leading companies.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#placedStudents" class="btn-primary">
+                    View Placed Students
+                </a>
+
+                <a href="#companies" class="btn-outline">
+                    Hiring Partners
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="assets/images/placement/placement-banner.png"
+                 alt="Placement Banner">
+
+        </div>
+
     </div>
 
-    <div class="stat-card">
-      <strong>95%</strong>
-      <span>Placement Support</span>
+</section>
+
+<!-- =======================================================
+     PLACEMENT STATISTICS
+======================================================= -->
+
+<section class="placement-stats">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Placement Highlights</span>
+
+            <h2>Our Placement Achievements</h2>
+
+            <p>
+                Our consistent placement record reflects the quality of
+                training, practical exposure, and career guidance provided
+                to every student.
+            </p>
+
+        </div>
+
+        <div class="stats-grid">
+
+            <div class="stat-card"
+                 *ngFor="let item of stats">
+
+                <div class="icon">
+
+                    <i [class]="item.icon"></i>
+
+                </div>
+
+                <h2>{{item.count}}</h2>
+
+                <h4>{{item.title}}</h4>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="stat-card">
-      <strong>₹3–8 LPA</strong>
-      <span>Salary Range</span>
+</section>
+
+<!-- =======================================================
+     PLACEMENT PROCESS
+======================================================= -->
+
+<section class="placement-process">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Placement Journey</span>
+
+            <h2>How We Prepare You</h2>
+
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card"
+                 *ngFor="let step of placementProcess">
+
+                <div class="process-icon">
+
+                    <i [class]="step.icon"></i>
+
+                </div>
+
+                <h3>{{step.title}}</h3>
+
+                <p>{{step.description}}</p>
+
+            </div>
+
+        </div>
+
     </div>
-  </div>
+
+</section>
+
+<!-- =======================================================
+     RECENTLY PLACED STUDENTS
+======================================================= -->
+
+<section class="placed-students"
+         id="placedStudents">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Success Stories</span>
+
+            <h2>Recently Placed Students</h2>
+
+            <p>
+                Our students are working in India's leading
+                multinational companies and engineering organizations.
+            </p>
+
+        </div>
+
+        <div class="students-grid">
+
+            <div class="student-card"
+                 *ngFor="let student of placedStudents">
+
+                <div class="student-image">
+
+                    <img [src]="student.image"
+                         [alt]="student.name">
+
+                </div>
+
+                <div class="student-content">
+
+                    <h3>{{student.name}}</h3>
+
+                    <p class="course">
+
+                        {{student.course}}
+
+                    </p>
+
+                    <p class="company">
+
+                        <i class="fas fa-building"></i>
+
+                        {{student.company}}
+
+                    </p>
+
+                    <p class="package">
+
+                        <i class="fas fa-money-bill-wave"></i>
+
+                        {{student.package}}
+
+                    </p>
+
+                    <span class="year">
+
+                        {{student.year}}
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+     HIRING PARTNERS
+======================================================= -->
+
+<section class="hiring-partners"
+         id="companies">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Hiring Companies</span>
+
+            <h2>Our Recruitment Partners</h2>
+
+            <p>
+                We collaborate with top companies to provide excellent
+                placement opportunities across various industries.
+            </p>
+
+        </div>
+
+        <div class="company-grid">
+
+            <div class="company-card"
+                 *ngFor="let company of companies">
+
+                <img [src]="company.logo"
+                     [alt]="company.name">
+
+                <h4>{{company.name}}</h4>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>

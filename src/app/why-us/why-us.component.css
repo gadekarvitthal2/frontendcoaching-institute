@@ -11,6 +11,29 @@
   margin-bottom: 50px;
 }
 
+
+.features1 {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 20px;
+
+}
+
+.feature1 {
+
+  background: white;
+
+  padding: 18px;
+
+  border-left: 5px solid var(--primary);
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .08);
+
+}
+
 .features {
   display: flex;
   gap: 30px;
@@ -21,6 +44,7 @@
   padding: 30px;
   border-radius: 12px;
   box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  border: 1px solid var(--primary);
 }
 
 .feature-card h3 {

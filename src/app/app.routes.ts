@@ -9,6 +9,7 @@ import { WhyUsComponent } from './why-us/why-us.component';
 import { BookDemoComponent } from './book-demo/book-demo.component';
 import { LoginComponent } from './login/login.component';
 import { StudentRegistrationComponent } from './student-registration/student-registration.component';
+import { CareerComponent } from './career/career.component';
 
 export const routes: Routes = [
   {path: 'layout',loadChildren: () => import('./layout/layout.module').then(m => m.LayoutModule)},
@@ -23,5 +24,6 @@ export const routes: Routes = [
   { path: 'resources', component: ResourcesComponent },
   { path: 'contact', component: ContactComponent },
   { path: 'book-demo', component: BookDemoComponent },
+  { path: 'career', component: CareerComponent },
   { path: '**', redirectTo: '' }
 ];

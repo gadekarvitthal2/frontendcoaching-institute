@@ -19,6 +19,6 @@ navItems = [
   { label: 'Why Us', link: '/why-us' },
   { label: 'Free Resources', link: '/resources' },
   { label: 'Contact', link: '/contact' },
-  // { label: 'Login', link: '/login' }
+  { label: 'Career', link: '/career' }
 ];
 }

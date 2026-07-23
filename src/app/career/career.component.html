@@ -1,0 +1,257 @@
+<!-- career.component.html -->
+
+<!-- ================= HERO SECTION ================= -->
+<section class="career-hero">
+  <div class="container">
+
+    <div class="hero-left">
+
+      <span class="tag">We're Hiring</span>
+
+      <h1>
+        Build Your Career
+        <span>With Education Trainings</span>
+      </h1>
+
+      <p>
+        Join our passionate team of educators and professionals to inspire,
+        innovate, and shape the future of technical education.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn-primary scroll-btn" (click)="jobsSection.scrollIntoView({ behavior: 'smooth' })">View Open Positions</button>
+        <button class="btn-outline">Life at Education</button>
+      </div>
+
+      <div class="hero-stats">
+        <div *ngFor="let item of stats">
+          <h2>{{item.value}}</h2>
+          <span>{{item.title}}</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-right">
+      <img src="/colleagues-working-project-discussing-details.jpg" alt="Career">
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= WHY JOIN US ================= -->
+
+<section class="career-about">
+
+  <div class="container">
+
+    <div class="section-title">
+      <span>WHY JOIN US</span>
+      <h2>Grow With Education Trainings</h2>
+      <p>
+        Work in an innovative learning environment where your talent,
+        creativity and dedication are appreciated.
+      </p>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-card" *ngFor="let item of benefits">
+
+        <i [class]="item.icon"></i>
+
+        <h3>{{item.title}}</h3>
+
+        <p>{{item.description}}</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= OUR CULTURE ================= -->
+
+<section class="culture">
+
+  <div class="container">
+
+    <div class="section-title">
+      <span>OUR CULTURE</span>
+      <h2>Our Core Values</h2>
+    </div>
+
+    <div class="culture-grid">
+
+      <div class="culture-card" *ngFor="let item of culture">
+
+        <i [class]="item.icon"></i>
+
+        <h4>{{item.title}}</h4>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= OPEN POSITIONS ================= -->
+
+<section class="jobs" #jobsSection>
+
+  <div class="container">
+
+    <div class="section-title">
+      <span>CAREER OPPORTUNITIES</span>
+      <h2>Current Openings</h2>
+      <p>
+        Explore exciting career opportunities and become a part of our growing team.
+      </p>
+    </div>
+
+    <div class="job-grid">
+
+      <div class="job-card" *ngFor="let job of jobs">
+
+        <div class="job-header">
+
+          <div class="job-icon">
+            <i [class]="job.icon"></i>
+          </div>
+
+          <div>
+
+            <h3>{{job.title}}</h3>
+
+            <span class="department">
+              {{job.department}}
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="job-info">
+
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>{{job.location}}</span>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-user-clock"></i>
+            <span>{{job.experience}}</span>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-briefcase"></i>
+            <span>{{job.type}}</span>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            <span>{{job.salary}}</span>
+          </div>
+
+        </div>
+
+        <div class="job-footer">
+
+          <button class="btn-primary">
+            Apply Now
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- ================= HIRING PROCESS ================= -->
+
+<section class="hiring-process">
+
+  <div class="container">
+
+    <div class="section-title">
+
+      <span>HIRING PROCESS</span>
+
+      <h2>How We Hire</h2>
+
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card"
+           *ngFor="let step of hiringProcess">
+
+        <div class="step-number">
+
+          {{step.step}}
+
+        </div>
+
+        <h3>{{step.title}}</h3>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="career-contact">
+
+    <div class="contact-content">
+
+        <span class="tag">We're Hiring</span>
+
+        <h2>Ready to Join Our Team?</h2>
+
+        <p>
+            We are always looking for passionate and talented professionals.
+            Send your resume or contact our HR team for current openings.
+        </p>
+
+        <div class="contact-info">
+
+            <a href="tel:+917219039013" class="contact-card">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                    <small>Call HR</small>
+                    <h4>+91 7219039013</h4>
+                </div>
+            </a>
+
+            <a href="mailto:careers@educationtrainings.in" class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <small>Email Resume</small>
+                    <h4>careers&#64;educationtrainings.in</h4>
+                </div>
+            </a>
+
+        </div>
+
+        <a href="mailto:careers@abctrainings.in" class="apply-btn">
+            <i class="fas fa-paper-plane"></i>
+            Send Your Resume
+        </a>
+
+    </div>
+
+</section>

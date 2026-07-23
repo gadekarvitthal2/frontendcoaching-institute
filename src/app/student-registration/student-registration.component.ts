@@ -9,7 +9,7 @@ import { Gender, TrainingMode, Course } from './enum';
 })
 export class StudentRegistrationComponent {
 
-    Gender = Gender;
+  Gender = Gender;
   TrainingMode = TrainingMode;
   Course = Course;
    student: any = {

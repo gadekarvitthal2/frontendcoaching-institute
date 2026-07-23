@@ -1,10 +1,186 @@
-<section class="programs">
-  <h2>Career-Oriented Programs</h2>
+<div class="programs-page">
 
-  <ul>
-    <li>✔ Job-Oriented Certification Programs</li>
-    <li>✔ Weekend Batches for Working Professionals</li>
-    <li>✔ Internship & Live Project Programs</li>
-    <li>✔ Online + Offline Hybrid Learning</li>
-  </ul>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h5>EDUCATION TRAININGS</h5>
+      <h1>Industry-Oriented Training Programs</h1>
+      <p>
+        Upgrade your career with practical training, live projects,
+        certification, internships and placement assistance.
+      </p>
+
+      <div class="hero-btns">
+        <button class="btn-primary" [routerLink]="'/courses'">Explore Programs</button>
+        <button class="btn-outline" [routerLink]="'/contact'">Contact Us</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+
+    <div class="stat">
+      <h2>{{stats.students}}+</h2>
+      <span>Students</span>
+    </div>
+
+    <div class="stat">
+      <h2>{{stats.courses}}+</h2>
+      <span>Programs</span>
+    </div>
+
+    <div class="stat">
+      <h2>{{stats.trainers}}+</h2>
+      <span>Expert Trainers</span>
+    </div>
+
+    <div class="stat">
+      <h2>{{stats.placement}}%</h2>
+      <span>Placement Support</span>
+    </div>
+
+  </section>
+
+  <!-- Categories -->
+
+  <section class="section">
+
+    <div class="title">
+      <h2>Training Programs</h2>
+      <p>Choose your career path</p>
+    </div>
+
+    <div class="categories">
+
+      <div class="category" *ngFor="let item of categories">
+
+        <div class="icon">
+          {{item.icon}}
+        </div>
+
+        <h3>{{item.title}}</h3>
+
+        <p>{{item.description}}</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Journey -->
+
+<section class="journey-section">
+
+    <h2 class="heading">Learning Journey</h2>
+
+    <div class="timeline">
+
+        <div class="progress-line"></div>
+
+        <div class="step" *ngFor="let item of journey; let i=index"
+             [style.animationDelay]="(i*0.4)+'s'">
+
+            <div class="circle">
+
+                <i [class]="item.icon"></i>
+
+            </div>
+
+            <h4>{{item.title}}</h4>
+
+            <p>{{item.description}}</p>
+
+        </div>
+
+    </div>
+
 </section>
+
+
+  <!-- Methodology -->
+
+  <section class="section gray">
+
+    <div class="title">
+
+      <h2>Training Methodology</h2>
+
+    </div>
+
+    <div class="methodology">
+
+      <div class="method">
+
+        <h1>40%</h1>
+
+        <span>Theory</span>
+
+      </div>
+
+      <div class="method">
+
+        <h1>60%</h1>
+
+        <span>Practical</span>
+
+      </div>
+
+      <div class="method">
+
+        <h1>100%</h1>
+
+        <span>Placement Guidance</span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Placement -->
+
+  <section class="section">
+
+    <div class="title">
+
+      <h2>Placement Process</h2>
+
+    </div>
+
+    <div class="placement">
+
+      <div class="process"
+
+        *ngFor="let process of placement">
+
+        {{process}}
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+
+  <section class="cta">
+
+    <h2>Start Your Career Today</h2>
+
+    <p>
+
+      Become Industry Ready with Education Trainings
+
+    </p>
+
+    <button [routerLink]="'/contact'">
+
+      Enroll Now
+
+    </button>
+
+  </section>
+
+</div>
