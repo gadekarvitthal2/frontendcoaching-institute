@@ -9,20 +9,31 @@ import { Component } from '@angular/core';
 })
 export class PlacementsComponent {
 
+  scrollToPlacedStudents(): void {
+    const element = document.getElementById('placedStudents1');
+
+    if (element) {
+      element.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  }
+
   stats = [
     {
       icon: 'fas fa-user-graduate',
-      count: '5000+',
+      count: '100+',
       title: 'Students Trained'
     },
     {
       icon: 'fas fa-briefcase',
-      count: '3200+',
+      count: '200+',
       title: 'Students Placed'
     },
     {
       icon: 'fas fa-building',
-      count: '250+',
+      count: '150+',
       title: 'Hiring Companies'
     },
     {
@@ -86,7 +97,7 @@ export class PlacementsComponent {
   placedStudents = [
 
     {
-      image: 'assets/images/students/student1.jpg',
+      image: '/student-image1.webp',
       name: 'Rahul Patil',
       course: 'Full Stack Development',
       company: 'TCS',
@@ -95,7 +106,7 @@ export class PlacementsComponent {
     },
 
     {
-      image: 'assets/images/students/student2.jpg',
+      image: '/student-image2.webp',
       name: 'Sneha Kulkarni',
       course: 'CATIA',
       company: 'Tata Technologies',
@@ -104,7 +115,7 @@ export class PlacementsComponent {
     },
 
     {
-      image: 'assets/images/students/student3.jpg',
+      image: '/student-image3.jpg',
       name: 'Amit Jadhav',
       course: 'PLC & SCADA',
       company: 'Siemens',
@@ -113,7 +124,7 @@ export class PlacementsComponent {
     },
 
     {
-      image: 'assets/images/students/student4.jpg',
+      image: '/student-image4.jpg',
       name: 'Priya Deshmukh',
       course: 'Data Science',
       company: 'Infosys',
@@ -122,7 +133,7 @@ export class PlacementsComponent {
     },
 
     {
-      image: 'assets/images/students/student5.jpg',
+      image: '/student-image5.jpg',
       name: 'Akash Shinde',
       course: 'AutoCAD Civil',
       company: 'L&T',
@@ -131,11 +142,59 @@ export class PlacementsComponent {
     },
 
     {
-      image: 'assets/images/students/student6.jpg',
+      image: '/student-image6.jpg',
       name: 'Pooja More',
       course: 'Python',
       company: 'Capgemini',
       package: '₹6.0 LPA',
+      year: '2026'
+    },
+    {
+      image: '/student-image7.jpg',
+      name: 'Priya Sharma',
+      course: 'Java Full Stack',
+      company: 'Infosys',
+      package: '₹5.8 LPA',
+      year: '2026'
+    },
+    {
+      image: '/student-image8.jpg',
+      name: 'Amit Deshmukh',
+      course: 'Python Full Stack',
+      company: 'Wipro',
+      package: '₹5.2 LPA',
+      year: '2026'
+    },
+    {
+      image: '/student-image9.jpg',
+      name: 'Sneha Jadhav',
+      course: 'Data Science',
+      company: 'Accenture',
+      package: '₹7.5 LPA',
+      year: '2026'
+    },
+    {
+      image: '/student-image10.webp',
+      name: 'Rohit Kale',
+      course: 'MERN Stack Development',
+      company: 'Capgemini',
+      package: '₹6.4 LPA',
+      year: '2026'
+    },
+    {
+      image: '/student-image11.jpg',
+      name: 'Pooja Pawar',
+      course: 'UI/UX Design',
+      company: 'Cognizant',
+      package: '₹4.9 LPA',
+      year: '2026'
+    },
+    {
+      image: '/student-image12.webp',
+      name: 'Akash Patil',
+      course: 'Angular Development',
+      company: 'Tech Mahindra',
+      package: '₹6.8 LPA',
       year: '2026'
     }
 
@@ -146,67 +205,56 @@ export class PlacementsComponent {
   // =====================================================
 
   companies = [
-
-    {
-      name: 'TCS',
-      logo: 'assets/images/companies/tcs.png'
-    },
-
-    {
-      name: 'Infosys',
-      logo: 'assets/images/companies/infosys.png'
-    },
-
-    {
-      name: 'Capgemini',
-      logo: 'assets/images/companies/capgemini.png'
-    },
-
     {
       name: 'Accenture',
-      logo: 'assets/images/companies/accenture.png'
+      logo: '/company-logo-accenture4.jpg'
     },
-
-    {
-      name: 'Wipro',
-      logo: 'assets/images/companies/wipro.png'
-    },
-
-    {
-      name: 'Tech Mahindra',
-      logo: 'assets/images/companies/techmahindra.png'
-    },
-
-    {
-      name: 'Tata Technologies',
-      logo: 'assets/images/companies/tatatechnologies.png'
-    },
-
-    {
-      name: 'Siemens',
-      logo: 'assets/images/companies/siemens.png'
-    },
-
-    {
-      name: 'Bosch',
-      logo: 'assets/images/companies/bosch.png'
-    },
-
     {
       name: 'Bajaj Auto',
-      logo: 'assets/images/companies/bajaj.png'
+      logo: '/company-logo-Bajaj10.jpg'
     },
-
+    {
+      name: 'Bosch',
+      logo: '/company-logo-bosch9.jpg'
+    },
+    {
+      name: 'Capgemini',
+      logo: '/company-logo-capgemini3.jpg'
+    },
+    {
+      name: 'Infosys',
+      logo: '/company-logo-Infosys2.jpg'
+    },
     {
       name: 'Mahindra',
-      logo: 'assets/images/companies/mahindra.png'
+      logo: '/company-logo-mahindra11.jpg'
     },
-
     {
       name: 'Persistent',
-      logo: 'assets/images/companies/persistent.png'
+      logo: '/company-logo-persistent12.jpg'
+    },
+    {
+      name: 'Siemens',
+      logo: '/company-logo-simense8.jpg'
+    },
+    {
+      name: 'Tata Motors',
+      logo: '/company-logo-tata-motors7.jpg'
+    },
+    {
+      name: 'TCS',
+      logo: '/company-logo-tcs1.jpg'
+    },
+    {
+      name: 'Tech Mahindra',
+      logo: '/company-logo-tech-mahindra6.jpg'
+    },
+    {
+      name: 'Wipro',
+      logo: '/company-logo-wipro5.jpg'
     }
-
   ];
+
+
 
 }

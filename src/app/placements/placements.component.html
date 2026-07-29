@@ -26,7 +26,7 @@
 
             <div class="hero-buttons">
 
-                <a href="#placedStudents" class="btn-primary">
+                <a class="btn-primary" (click)="scrollToPlacedStudents()">
                     View Placed Students
                 </a>
 
@@ -40,8 +40,7 @@
 
         <div class="hero-image">
 
-            <img src="assets/images/placement/placement-banner.png"
-                 alt="Placement Banner">
+            <img src="/placement-banner.png" alt="Placement Banner">
 
         </div>
 
@@ -73,8 +72,7 @@
 
         <div class="stats-grid">
 
-            <div class="stat-card"
-                 *ngFor="let item of stats">
+            <div class="stat-card" *ngFor="let item of stats">
 
                 <div class="icon">
 
@@ -97,7 +95,7 @@
 <!-- =======================================================
      PLACEMENT PROCESS
 ======================================================= -->
-
+<!-- 
 <section class="placement-process">
 
     <div class="container">
@@ -112,8 +110,7 @@
 
         <div class="process-grid">
 
-            <div class="process-card"
-                 *ngFor="let step of placementProcess">
+            <div class="process-card" *ngFor="let step of placementProcess">
 
                 <div class="process-icon">
 
@@ -131,14 +128,13 @@
 
     </div>
 
-</section>
+</section> -->
 
 <!-- =======================================================
      RECENTLY PLACED STUDENTS
 ======================================================= -->
 
-<section class="placed-students"
-         id="placedStudents">
+<section class="placed-students" id="placedStudents">
 
     <div class="container">
 
@@ -157,13 +153,11 @@
 
         <div class="students-grid">
 
-            <div class="student-card"
-                 *ngFor="let student of placedStudents">
+            <div class="student-card" id="placedStudents1" #placedStudents *ngFor="let student of placedStudents">
 
                 <div class="student-image">
 
-                    <img [src]="student.image"
-                         [alt]="student.name">
+                    <img [src]="student.image" [alt]="student.name">
 
                 </div>
 
@@ -213,8 +207,7 @@
      HIRING PARTNERS
 ======================================================= -->
 
-<section class="hiring-partners"
-         id="companies">
+<section class="hiring-partners" id="companies">
 
     <div class="container">
 
@@ -222,22 +215,20 @@
 
             <span>Hiring Companies</span>
 
-            <h2>Our Recruitment Partners</h2>
+            <h2>Companies Where Our Students Work</h2>
 
             <p>
-                We collaborate with top companies to provide excellent
-                placement opportunities across various industries.
+                We prepare students with industry-relevant skills and connect them with career opportunities through our
+                growing network of hiring partners.
             </p>
 
         </div>
 
         <div class="company-grid">
 
-            <div class="company-card"
-                 *ngFor="let company of companies">
+            <div class="company-card" *ngFor="let company of companies">
 
-                <img [src]="company.logo"
-                     [alt]="company.name">
+                <img [src]="company.logo" [alt]="company.name">
 
                 <h4>{{company.name}}</h4>
 
